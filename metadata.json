@@ -1,0 +1,6 @@
+{
+  "name": "MentorVerse AI",
+  "description": "Turn Dreams Into Mastery. Personal AI Mentor creating adaptive roadmaps, interactive lessons, and real-time guidance for any goal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
